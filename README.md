@@ -1,7 +1,7 @@
 # TAIF Specimen Data Extraction
 
 An R workflow using [{targets}](https://docs.ropensci.org/targets/) to
-scrape specimen data from the Taiwan Herbarium (TAIF) website.
+download specimen data from the Taiwan Herbarium (TAIF) website.
 
 ## Setup
 
@@ -86,5 +86,4 @@ for most fields and an `Error` column with the error message. Review the
 - The scraper uses Sys.sleep() implicitly (via targets' memory management)
   to be respectful of the TAIF server
 - Large batches of URLs may take considerable time due to network
-  requests
-- Ensure you have a stable internet connection during execution
+  requests. Not intended for downloading large amounts of data.

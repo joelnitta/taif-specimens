@@ -30,8 +30,6 @@ https://taif.tfri.gov.tw/search/specimen.php?SpcmID=248419&DupID=1&SeriID=1&DetI
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=207039&DupID=1&SeriID=1&DetID=140504&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=16968&DupID=1&SeriID=1&DetID=248464&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=16961&DupID=1&SeriID=1&DetID=248457&l=Eng
-https://taif.tfri.gov.tw/search/result.php?l=Eng&ol=1&keyword=Odontosoria
-https://taif.tfri.gov.tw/search/result.php?l=Eng&ol=1&keyword=Odontosoria%20minutula
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=428304&DupID=1&SeriID=1&DetID=598952&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=405458&DupID=1&SeriID=1&DetID=563467&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=358881&DupID=1&SeriID=1&DetID=493954&l=Eng
@@ -39,7 +37,6 @@ https://taif.tfri.gov.tw/search/specimen.php?SpcmID=358881&DupID=2&SeriID=1&DetI
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=438157&DupID=1&SeriID=1&DetID=613154&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=383978&DupID=1&SeriID=1&DetID=533152&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=363840&DupID=1&SeriID=1&DetID=500613&l=Eng
-https://taif.tfri.gov.tw/search/result.php?l=Eng&ol=1&keyword=Odontosoria%20intermedia
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=447581&DupID=1&SeriID=1&DetID=626770&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=439200&DupID=1&SeriID=1&DetID=614445&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=434740&DupID=1&SeriID=1&DetID=608343&l=Eng
@@ -81,3 +78,6 @@ https://taif.tfri.gov.tw/search/specimen.php?SpcmID=299898&DupID=1&SeriID=1&DetI
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=259122&DupID=1&SeriID=1&DetID=337689&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=277276&DupID=2&SeriID=1&DetID=369806&l=Eng
 https://taif.tfri.gov.tw/search/specimen.php?SpcmID=277276&DupID=1&SeriID=1&DetID=369805&l=Eng
+https://taif.tfri.gov.tw/search/specimen.php?SpcmID=242044&DupID=1&SeriID=1&DetID=311133&l=Eng
+https://taif.tfri.gov.tw/search/specimen.php?SpcmID=237400&DupID=1&SeriID=1&DetID=302957&l=Eng
+https://taif.tfri.gov.tw/search/specimen.php?SpcmID=388161&DupID=1&SeriID=1&DetID=539653&l=Eng
