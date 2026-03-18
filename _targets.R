@@ -1,5 +1,6 @@
 # Load packages
 library(targets)
+library(tarchetypes)
 library(rvest)
 library(dplyr)
 library(purrr)
@@ -16,13 +17,15 @@ tar_option_set(
 # Source helper functions
 source("R/scrape_specimen.R")
 source("R/read_urls.R")
+source("R/write_output.R")
 
 # Define the targets workflow
 list(
   # Read URLs from file
-  tar_target(
+  tar_file_read(
     specimen_urls,
-    read_specimen_urls("urls.txt"),
+    "urls.txt",
+    read_specimen_urls(!!.x),
     description = "Load specimen URLs from urls.txt"
   ),
 
@@ -34,14 +37,9 @@ list(
   ),
 
   # Write results to spreadsheet
-  tar_target(
+  tar_file(
     output_file,
-    {
-      output_path <- "taif_specimens.csv"
-      readr::write_csv(specimen_data, output_path)
-      message("Results written to ", output_path)
-      output_path
-    },
+    write_specimen_csv(specimen_data),
     description = "Write specimen data to CSV spreadsheet"
   )
 )
