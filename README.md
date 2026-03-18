@@ -87,3 +87,8 @@ for most fields and an `Error` column with the error message. Review the
   to be respectful of the TAIF server
 - Large batches of URLs may take considerable time due to network
   requests. Not intended for downloading large amounts of data.
+
+## License
+
+This project is licensed under the MIT License. See
+[LICENSE](LICENSE) for details.
