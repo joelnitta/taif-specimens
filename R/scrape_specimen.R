@@ -130,7 +130,10 @@ scrape_specimen <- function(url) {
 scrape_specimens <- function(urls) {
   message("Scraping ", length(urls), " specimens...")
 
-  results <- purrr::map_df(urls, scrape_specimen)
+  results <-
+    urls |>
+    unique() |>
+    purrr::map_df(scrape_specimen)
 
   message("Scraping complete. Retrieved ", nrow(results), " records.")
 
